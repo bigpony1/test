@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스위스 7박 8일 여행 🇨🇭</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Inter:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Swiss Trip 🇨🇭</h1>
+            <nav class="nav">
+                <a href="#hero">홈</a>
+                <a href="#itinerary">일정표</a>
+                <a href="#tips">여행 팁</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>26.09.05~09.12<br>7박 8일 스위스 여행</h2>
+            <p>취리히에서 그린델발트까지.</p>
+            <a href="#itinerary" class="btn">일정 시작하기 👇</a>
+        </div>
+    </section>
+
+    <section id="map" class="container map-section">
+        <h2>🗺️ 여행지 미리보기 (그린델발트)</h2>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10935.632263435165!2d8.026858296362306!3d46.62483863412353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478fa4d039049443%3A0x266453966a3d92fb!2sGrindelwald!5e0!3m2!1sko!2sch!4v1707470000000!5m2!1sko!2sch"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <main id="itinerary" class="container itinerary">
+        <div class="timeline">
+            <!-- Day 1 -->
+            <div class="day-card" data-day="1">
+                <div class="day-header">
+                    <span class="day-badge">Day 1</span>
+                    <h3>🇨🇭 스위스 도착 & 취리히/루체른</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">취리히 공항 도착 후 루체른으로 이동. 카펠교와 호수의 낭만 즐기기.</p>
+                    <ul class="details hidden">
+                        <li>✈️ 취리히 공항 도착</li>
+                        <li>🚆 렌트카 그린델발트 이동 (약 2~2:30분)</li>
+                        <li>🌉 카펠교 야경 감상</li>
+                        <li>🏨 루체른 숙박</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-card" data-day="2">
+                <div class="day-header">
+                    <span class="day-badge">Day 2</span>
+                    <h3>🏔️ 루체른 & 산들의 여왕</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">리기산 또는 필라투스 등정 후 유람선 타기.</p>
+                    <ul class="details hidden">
+                        <li>🛳️ 루체른 호수 유람선</li>
+                        <li>⛰️ 리기산 산악열차 등반</li>
+                        <li>🧖 리기 칼트바트 온천 (선택)</li>
+                        <li>🏨 루체른 숙박 (연박)</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-card" data-day="3">
+                <div class="day-header">
+                    <span class="day-badge">Day 3</span>
+                    <h3>🚂 골든패스 라인 & 인터라켄</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">아름다운 기차 여행 후 인터라켄 도착. 브리엔츠 호수의 에메랄드 빛깔.</p>
+                    <ul class="details hidden">
+                        <li>🚆 골든패스 라인 (루체른 -> 인터라켄)</li>
+                        <li>🛳️ 브리엔츠 호수 유람선</li>
+                        <li>🏘️ 이젤발트 마을 산책 (사랑의 불시착 촬영지)</li>
+                        <li>🏨 그린델발트 또는 인터라켄 숙박</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 4 -->
+            <div class="day-card" data-day="4">
+                <div class="day-header">
+                    <span class="day-badge">Day 4</span>
+                    <h3>🔝 유럽의 지붕, 융프라우요흐</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">융프라우요흐 전망대와 얼음 궁전. 신라면 먹기!</p>
+                    <ul class="details hidden">
+                        <li>🚠 아이거 익스프레스/산악열차 탑승</li>
+                        <li>🏔️ 융프라우요흐 전망대 (3,454m)</li>
+                        <li>🍜 컵라면 시식</li>
+                        <li>🚶 하이킹 (아이거 글레처 -> 클라이네 샤이덱)</li>
+                        <li>🏨 그린델발트/인터라켄 숙박</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 5 -->
+            <div class="day-card" data-day="5">
+                <div class="day-header">
+                    <span class="day-badge">Day 5</span>
+                    <h3>🦅 액티비티 천국, 피르스트</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">그린델발트 피르스트에서 즐기는 짜릿한 액티비티와 하이킹.</p>
+                    <ul class="details hidden">
+                        <li>🚠 피르스트 곤돌라 탑승</li>
+                        <li>🦅 피르스트 플라이어/글라이더</li>
+                        <li>🛴 트로티 바이크 타고 하산</li>
+                        <li>🏨 그린델발트/인터라켄 숙박</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 6 -->
+            <div class="day-card" data-day="6">
+                <div class="day-header">
+                    <span class="day-badge">Day 6</span>
+                    <h3>🍫 마터호른을 찾아서, 체르마트</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">청정 마을 체르마트로 이동. 황금 호러닝 일출 보기.</p>
+                    <ul class="details hidden">
+                        <li>🚆 기차로 체르마트 이동</li>
+                        <li>🏔️ 고르너그라트 전망대</li>
+                        <li>🏞️ 리펠제 호수에 비친 마터호른</li>
+                        <li>🏨 체르마트 숙박 (테라스 뷰 추천)</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 7 -->
+            <div class="day-card" data-day="7">
+                <div class="day-header">
+                    <span class="day-badge">Day 7</span>
+                    <h3>🚆 빙하특급 또는 스위스의 수도 베른</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">취향에 따라 선택하는 마지막 날 일정.</p>
+                    <ul class="details hidden">
+                        <li>선택 A: 🚆 빙하특급 (Glacier Express) 맛보기</li>
+                        <li>선택 B: 🐻 베른 구시가지 (유네스코 문화유산)</li>
+                        <li>🛍️ 기념품 쇼핑 (초콜릿, 시계)</li>
+                        <li>🏨 취리히 공항 근처 숙박</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+            <!-- Day 8 -->
+            <div class="day-card" data-day="8">
+                <div class="day-header">
+                    <span class="day-badge">Day 8</span>
+                    <h3>🛫 안녕, 스위스!</h3>
+                </div>
+                <div class="day-content">
+                    <p class="summary">여행을 마무리하고 공항으로 이동.</p>
+                    <ul class="details hidden">
+                        <li>☕ 마지막 모닝 커피</li>
+                        <li>✈️ 취리히 공항 이동 및 출국</li>
+                        <li class="photo-upload-item">
+                            <label class="photo-label">
+                                📷 추억 사진 추가
+                                <input type="file" accept="image/*" class="photo-input">
+                            </label>
+                            <div class="photo-preview"></div>
+                        </li>
+                    </ul>
+                    <button class="toggle-btn" aria-label="상세 보기">더 보기 +</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="currency-converter" class="container converter-section">
+        <h2>🇨🇭 환율 계산기 (CHF ↔ KRW)</h2>
+        <div class="converter-card">
+            <div class="input-group">
+                <label for="exchange-rate">기준 환율 (1 CHF)</label>
+                <input type="number" id="exchange-rate" value="1550">
+            </div>
+            <div class="converter-row">
+                <div class="input-group">
+                    <label for="chf-input">스위스 프랑 (CHF)</label>
+                    <input type="number" id="chf-input" placeholder="0">
+                </div>
+                <div class="arrow">➡️</div>
+                <div class="input-group">
+                    <label for="krw-output">한국 원화 (KRW)</label>
+                    <input type="text" id="krw-output" readonly placeholder="0 원">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="budget" class="container budget-section">
+        <h2>여행 경비 계산기 💰</h2>
+        <p>예상되는 경비를 입력하여 총 예산을 계획해보세요.</p>
+
+        <div class="calculator-card">
+            <div class="input-group">
+                <label for="flight">✈️ 항공권 (인당)</label>
+                <input type="number" id="flight" placeholder="예: 1500000">
+            </div>
+            <div class="input-group">
+                <label for="accommodation">🏨 숙박비 (총액)</label>
+                <input type="number" id="accommodation" placeholder="예: 2000000">
+            </div>
+            <div class="input-group">
+                <label for="transport">🚆 교통비 (스위스패스 등)</label>
+                <input type="number" id="transport" placeholder="예: 600000">
+            </div>
+            <div class="input-group">
+                <label for="food">🧀 식비 (5건)</label>
+                <input type="number" class="food-cost" placeholder="식비 1">
+                <input type="number" class="food-cost" placeholder="식비 2">
+                <input type="number" class="food-cost" placeholder="식비 3">
+                <input type="number" class="food-cost" placeholder="식비 4">
+                <input type="number" class="food-cost" placeholder="식비 5">
+            </div>
+            <div class="input-group">
+                <label for="activity">🏂 액티비티/입장료 (5건)</label>
+                <input type="number" class="activity-cost" placeholder="액티비티 1">
+                <input type="number" class="activity-cost" placeholder="액티비티 2">
+                <input type="number" class="activity-cost" placeholder="액티비티 3">
+                <input type="number" class="activity-cost" placeholder="액티비티 4">
+                <input type="number" class="activity-cost" placeholder="액티비티 5">
+            </div>
+            <div class="input-group">
+                <label for="shopping">🛍️ 쇼핑/기타 (5건)</label>
+                <input type="number" class="shopping-cost" placeholder="쇼핑 1">
+                <input type="number" class="shopping-cost" placeholder="쇼핑 2">
+                <input type="number" class="shopping-cost" placeholder="쇼핑 3">
+                <input type="number" class="shopping-cost" placeholder="쇼핑 4">
+                <input type="number" class="shopping-cost" placeholder="쇼핑 5">
+            </div>
+
+            <div class="result-area">
+                <h3>총 예상 경비</h3>
+                <p id="total-cost">0 원</p>
+                <button id="calc-btn" class="btn calc-btn">계산하기</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made by bjm</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
